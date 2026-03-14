@@ -1,0 +1,203 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MP — Author Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f0f14;
+      --panel:#16161d;
+      --gold:#d4af37;
+      --soft-gold:#f1d27a;
+      --text:#eaeaf0;
+      --muted:#b8b8c7;
+      --accent:#7a1f2a; /* regret tone */
+      --accent2:#1f3a5f; /* grace tone */
+    }*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{text-decoration:none;color:inherit}
+
+.container{width:min(1200px,92%);margin:auto}
+
+header{
+  padding:18px 0;
+  position:sticky;top:0;z-index:10;
+  background:rgba(15,15,20,.7);
+  backdrop-filter: blur(10px);
+  border-bottom:1px solid rgba(212,175,55,.15);
+}
+
+nav{display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:'Playfair Display',serif;font-size:22px;letter-spacing:.5px}
+.logo span{color:var(--gold)}
+
+.nav-links{display:flex;gap:28px;font-size:14px;color:var(--muted)}
+.nav-links a:hover{color:var(--gold)}
+
+/* HERO */
+.hero{padding:90px 0 70px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+
+.eyebrow{color:var(--soft-gold);letter-spacing:2px;font-size:12px;margin-bottom:14px}
+
+h1{
+  font-family:'Playfair Display',serif;
+  font-weight:700;
+  font-size:clamp(34px,5vw,56px);
+  line-height:1.1;
+  margin:0 0 22px;
+}
+
+.subtitle{color:var(--muted);font-size:16px;line-height:1.7;margin-bottom:36px}
+
+.btn{
+  display:inline-block;
+  padding:14px 26px;
+  border-radius:40px;
+  font-size:14px;
+  letter-spacing:.5px;
+  transition:.25s ease;
+}
+
+.btn-primary{
+  background:linear-gradient(90deg,var(--gold),var(--soft-gold));
+  color:#1a1a1a;
+  font-weight:600;
+  box-shadow:0 10px 30px rgba(212,175,55,.25);
+}
+
+.btn-primary:hover{transform:translateY(-2px)}
+
+.cover-wrap{
+  background:linear-gradient(145deg,rgba(122,31,42,.25),rgba(31,58,95,.25));
+  padding:28px;
+  border-radius:24px;
+  border:1px solid rgba(212,175,55,.18);
+  box-shadow:0 25px 60px rgba(0,0,0,.45);
+}
+
+.cover{
+  width:100%;
+  aspect-ratio:2/3;
+  border-radius:18px;
+  background:#222;
+  display:flex;align-items:center;justify-content:center;
+  color:#777;font-size:14px;
+}
+
+/* SECTIONS */
+section{padding:90px 0}
+.section-title{
+  font-family:'Playfair Display',serif;
+  font-size:34px;
+  margin:0 0 18px;
+}
+.section-sub{color:var(--muted);max-width:700px;line-height:1.7;margin-bottom:50px}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.author-photo{
+  width:100%;aspect-ratio:1/1;border-radius:24px;background:#222;
+  border:1px solid rgba(212,175,55,.15);
+  display:flex;align-items:center;justify-content:center;color:#666;font-size:14px
+}
+
+.bio{color:var(--muted);line-height:1.9;font-size:16px}
+
+/* PREVIEW */
+.preview{
+  background:var(--panel);
+  border-radius:28px;
+  padding:50px;
+  border:1px solid rgba(212,175,55,.12);
+  box-shadow:0 20px 50px rgba(0,0,0,.35);
+}
+
+.excerpt{
+  font-family:'Playfair Display',serif;
+  font-size:22px;
+  line-height:1.8;
+  color:#ddd;
+}
+
+.quote-mark{color:var(--gold);font-size:40px;vertical-align:top}
+
+footer{
+  padding:40px 0;
+  border-top:1px solid rgba(212,175,55,.12);
+  color:#888;font-size:13px;text-align:center
+}
+
+/* RESPONSIVE */
+@media (max-width:900px){
+  .hero-grid,.about-grid{grid-template-columns:1fr}
+  .hero{padding-top:60px}
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">MP<span>.</span> Author</div>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#preview">Preview</a>
+          <a href="#buy">Buy</a>
+        </div>
+      </nav>
+    </div>
+  </header>  <!-- HERO -->  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">MEMOIR • INSPIRATIONAL • TRUE STORY</div>
+        <h1>Sorry Mom</h1>
+        <p class="subtitle">
+          A powerful memoir of mistakes, distance, guilt, and the long road back to love, forgiveness, and grace.
+        </p>
+        <a id="buy" class="btn btn-primary" href="#">Buy on Amazon</a>
+      </div><div class="cover-wrap">
+    <div class="cover">Book Cover Image Here</div>
+  </div>
+</div>
+
+  </section>  <!-- ABOUT -->  <section id="about">
+    <div class="container about-grid">
+      <div class="author-photo">Author Photo Here</div>
+      <div>
+        <h2 class="section-title">About the Author</h2>
+        <p class="bio">
+          MP writes from lived experience—raw, honest, and deeply human. Growing up through hardship and hard lessons,
+          his journey is one of falling, learning, and rising again with humility.
+          <br/><br/>
+          What began as personal regret became a mission to heal relationships and inspire others to value family,
+          responsibility, and second chances.
+          <br/><br/>
+          <strong>Sorry Mom</strong> is not just a story. It’s an apology, a confession, and a tribute to unconditional love.
+        </p>
+      </div>
+    </div>
+  </section>  <!-- PREVIEW -->  <section id="preview">
+    <div class="container">
+      <h2 class="section-title">Chapter Preview</h2>
+      <p class="section-sub">A glimpse into the emotional core of the story.</p><div class="preview">
+    <p class="excerpt">
+      <span class="quote-mark">“</span>
+      I thought time would erase the damage I had done. But every success felt empty,
+      every celebration sounded quiet—because the one voice I needed most was missing.
+      <br/><br/>
+      The day I finally called home, I wasn’t a hero returning. I was just a son,
+      learning how to say the two words that mattered most.
+      <span class="quote-mark">”</span>
+    </p>
+  </div>
+</div>
+
+  </section>  <footer>
+    © <span id="year"></span> MP • Author Portfolio
+  </footer>  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script></body>
+</html>
